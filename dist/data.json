@@ -1,28 +1,847 @@
 {
-  "lastChecked": "2026-11-16",
+  "lastChecked": "2026-11-23",
   "feeds": [
     {
       "name": "OpenAI",
       "status": "ok",
-      "checked": "2026-11-16"
+      "checked": "2026-11-23"
     },
     {
       "name": "Google AI",
       "status": "ok",
-      "checked": "2026-11-16"
+      "checked": "2026-11-23"
     },
     {
       "name": "Google DeepMind",
       "status": "ok",
-      "checked": "2026-11-16"
+      "checked": "2026-11-23"
     },
     {
       "name": "arXiv",
       "status": "ok",
-      "checked": "2026-11-16"
+      "checked": "2026-11-23"
     }
   ],
   "entries": [
+    {
+      "date": "2026-11-23",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "Richpanel helps companies automate 50% of support in 30 days",
+      "summary": "Publisher excerpt: Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with…",
+      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+      "automated": true
+    },
+    {
+      "date": "2026-11-23",
+      "type": "News",
+      "publisher": "Google DeepMind",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "summary": "Publisher excerpt: Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
+      "automated": true
+    },
+    {
+      "date": "2026-11-23",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "Connected intelligence for in-house legal",
+      "summary": "Publisher excerpt: Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can…",
+      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+      "automated": true
+    },
+    {
+      "date": "2026-11-23",
+      "type": "News",
+      "publisher": "Google AI",
+      "title": "A more tailored Google Search that’s uniquely yours",
+      "summary": "Publisher excerpt: Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the…",
+      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps",
+      "automated": true
+    },
+    {
+      "date": "2026-11-22",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "Perplexity and Intelligence",
+      "summary": "Publisher excerpt: How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
+      "url": "https://openai.com/index/perplexity-and-intelligence",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Who Grades the Agent? Privilege Separation for Coding-Agent Benchmarks",
+      "summary": "Publisher excerpt: Benchmarks for AI-based coding agents are a staple of the current AI landscape, because they…",
+      "url": "https://arxiv.org/abs/2611.27860",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "When Does Looking Closer Pay Off? Simple Foveated ViTs for Fine-Grained Recognition",
+      "summary": "Publisher excerpt: Fine-grained recognition benefits from high resolution, but not every image region needs…",
+      "url": "https://arxiv.org/abs/2611.27788",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Underwater Spectral Recovery via Multi-View Hyperspectral Imaging",
+      "summary": "Publisher excerpt: Underwater imaging suffers from wavelength-dependent absorption and scattering that distort scenes and obscure spectral signatures. While RGB…",
+      "url": "https://arxiv.org/abs/2611.27822",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Topology Hub Optimal Transport: Eliminating Long Context Dilution at Flash Speed",
+      "summary": "Publisher excerpt: Long-context models use sparse or structured attention to avoid quadratic cost, yet retrieving…",
+      "url": "https://arxiv.org/abs/2611.27951",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "The Optimal Sample Complexity of Agnostic PAC Learning for Partial Concept Classes",
+      "summary": "Publisher excerpt: Let $\\mathcal H\\subseteq\\{-1,+1,\\star\\}^{\\mathcal X}$ be a partial concept class of finite VC…",
+      "url": "https://arxiv.org/abs/2611.27946",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "The Dual-Tier Sentiment Framework: Scalable Multimodal UX Attribution in Web Search",
+      "summary": "Publisher excerpt: Sustaining user experience (UX) quality in large-scale web search requires scalable evaluation. Traditional…",
+      "url": "https://arxiv.org/abs/2611.27899",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "TEA-Bench-BR: Can Coding Agents Turn a Branching Clinical Specification into Correct Code?",
+      "summary": "Publisher excerpt: Coding agents increasingly implement rules written by domain experts, and bugs in…",
+      "url": "https://arxiv.org/abs/2611.27895",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning",
+      "summary": "Publisher excerpt: Vision-language models (VLMs) exhibit strong semantic understanding but remain limited in their ability to reason…",
+      "url": "https://arxiv.org/abs/2611.27915",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Star Panoptic Quality: Selectively Evaluating Split and Merged Instances",
+      "summary": "Publisher excerpt: Detecting individual instances is crucial for many segmentation problems. However, expert instance annotations are often…",
+      "url": "https://arxiv.org/abs/2611.27913",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Speculative Decoding Is Less Speculative Than You Think",
+      "summary": "Publisher excerpt: Speculative decoding accelerates language-model inference by preparing candidate continuations before the target model generates them. Its…",
+      "url": "https://arxiv.org/abs/2611.27891",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Search-RSI: Expanding Search Worlds Along Multimodal Agents' Capability Frontier",
+      "summary": "Publisher excerpt: Multimodal search agents answer knowledge intensive visual questions by grounding them in retrieved evidence, and…",
+      "url": "https://arxiv.org/abs/2611.27780",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Sampling non-abelian lattice gauge theories with diffusion models",
+      "summary": "Publisher excerpt: We present gauge-equivariant diffusion models as samplers for lattice gauge theories (LGTs). Using lattice gauge-equivariant convolutional…",
+      "url": "https://arxiv.org/abs/2611.27821",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "SUAF: Spectral Universal Advantage Features for Zero-Shot Policy Improvement",
+      "summary": "Publisher excerpt: Reward-independent representations enable reinforcement learning agents to reuse knowledge across tasks, but limited representation capacity…",
+      "url": "https://arxiv.org/abs/2611.27919",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "SLP-Bench: Evaluating and Improving Acoustic Claims of Reasoning Audio Language Models on Clinical Speech",
+      "summary": "Publisher excerpt: Audio language models (ALMs) can answer clinical questions from speech,…",
+      "url": "https://arxiv.org/abs/2611.27810",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "SLICR: Strategy Logic-Guided Multi-Agent Reinforcement Learning",
+      "summary": "Publisher excerpt: Specification-guided reinforcement learning (RL) translates formal specifications of desired behavior of agents into shaped rewards. This paper introduces…",
+      "url": "https://arxiv.org/abs/2611.27865",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Renormalized Entropy from Symmetries: Simplicity Bias and Neural Heat Death",
+      "summary": "Publisher excerpt: Neural networks have parameter symmetries: parameter transformations that do not affect the represented function.…",
+      "url": "https://arxiv.org/abs/2611.27889",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Refrain: Learning Multi-Shot Consistency from Inconsistent References for A$^2$O Video Generation",
+      "summary": "Publisher excerpt: A comic-book character, a photorealistic cityscape, an oil-painted coffee cup -- such stylistically…",
+      "url": "https://arxiv.org/abs/2611.27806",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Redesigning Neural Networks to Not be Confidently Wrong even to Strong Adversarial Attacks",
+      "summary": "Publisher excerpt: Early deep learning models attempted to simulate visual perception using a…",
+      "url": "https://arxiv.org/abs/2611.27811",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Ranking-Preserving Coreset Selection for Efficient Evolutionary Hyperparameter Optimization",
+      "summary": "Publisher excerpt: Hyperparameter optimization (HPO) is essential for high predictive performance, but its computational cost becomes prohibitive when…",
+      "url": "https://arxiv.org/abs/2611.27959",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "QuantStream3D: Geometry-Aligned Low-Bit KV Cache Quantization for Streaming Visual Geometry Transformers",
+      "summary": "Publisher excerpt: Streaming visual geometry transformers retain historical key-value (KV) states as cross-view geometric memory,…",
+      "url": "https://arxiv.org/abs/2611.27901",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "QuASAR: Toward an LLM-Assisted Framework for Screening, Prototyping, and Assessing Quantum-Advantage Opportunities in Scientific Computing",
+      "summary": "Publisher excerpt: Identifying scientific computations that could benefit from quantum algorithms…",
+      "url": "https://arxiv.org/abs/2611.27778",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Optimal Linear Regression Without a Variance",
+      "summary": "Publisher excerpt: We study high-probability linear regression in the infinite variance regime, wherecthe regression noise has only a finite conditional…",
+      "url": "https://arxiv.org/abs/2611.27983",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "OpenAHBU: Open-sourced Automatic Human Behaviour Understanding Toolkit Through Facial Behaviour Analysis",
+      "summary": "Publisher excerpt: Automatic facial behaviour understanding (AFBU) is fundamental to various human-centred applications, yet existing…",
+      "url": "https://arxiv.org/abs/2611.27862",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "On the Complete Feature Set for ADHD Classification in Children and Adolescents Based on EEG Signals",
+      "summary": "Publisher excerpt: Attention-deficit/hyperactivity disorder is a neurodevelopmental condition that can…",
+      "url": "https://arxiv.org/abs/2611.27970",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Non-penetrating World Models",
+      "summary": "Publisher excerpt: We study a new problem of preventing object penetration in interactive video world models. To understand how existing models handle this,…",
+      "url": "https://arxiv.org/abs/2611.27963",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Neural Defend ARCAS 290M: A Robust Foundation Model for AI-Generated Audio Detection",
+      "summary": "Publisher excerpt: Voice cloning now needs only seconds of audio, and detectors tuned to…",
+      "url": "https://arxiv.org/abs/2611.27784",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Model Carving: Training Transformers That Optimize Their Own Topology",
+      "summary": "Publisher excerpt: Machine learning has largely kept separate the choice of architecture and the process of training.…",
+      "url": "https://arxiv.org/abs/2611.27962",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Mixture of Latent Recursions for Low-Rank Adaptation",
+      "summary": "Publisher excerpt: Low-Rank Adaptation (LoRA) performs task-specific adaptation using a fixed low-rank architecture, whose expressiveness is typically increased by…",
+      "url": "https://arxiv.org/abs/2611.27823",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "MemOnce: A Scalable Memory Architecture for Large Language Models",
+      "summary": "Publisher excerpt: Deploying large language models (LLMs) in long-horizon and continual interactions requires maintaining reusable memory states…",
+      "url": "https://arxiv.org/abs/2611.27973",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "LesionAgent: Training-Free Agentic Tumor Tracking and Response Assessment in Longitudinal CT",
+      "summary": "Publisher excerpt: Every few months, a cancer patient's CT scans decide whether treatment continues. 3D…",
+      "url": "https://arxiv.org/abs/2611.27876",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Interpretable Tissue Architecture Complements Pathology Foundation Models",
+      "summary": "Publisher excerpt: Tissue architecture provides important information for histopathological assessment, yet its complementary predictive value alongside pathology foundation-model representations…",
+      "url": "https://arxiv.org/abs/2611.27881",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Integrating Generative Artificial Intelligence with Learning Style Models: Opportunities, Challenges, and Future Directions",
+      "summary": "Publisher excerpt: Generative Artificial Intelligence (Generative AI) has emerged as a powerful tool…",
+      "url": "https://arxiv.org/abs/2611.27868",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+      "summary": "Publisher excerpt: Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage,…",
+      "url": "https://openai.com/business/customer-stories/hebbia",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Graph Signal Generation via Graph-Aware Diffusion Models",
+      "summary": "Publisher excerpt: Many signals are defined on the nodes of a graph, such as traffic flow at road sensors…",
+      "url": "https://arxiv.org/abs/2611.27826",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Functional Depth Is Learned: Isolating the Computation That Layers Produce Only Together",
+      "summary": "Publisher excerpt: Transformer performance scales with depth, but layer count merely counts the opportunities…",
+      "url": "https://arxiv.org/abs/2611.27911",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "From Gist to Verbatim: The Controllable Path of One Image Through a Diffusion Prior",
+      "summary": "Publisher excerpt: Modern generative models are typically studied for their ability to…",
+      "url": "https://arxiv.org/abs/2611.27875",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Feasibility of Multifrequency Neural Network-Based Wave Inversion in Ultrasound Time-Harmonic Elastography",
+      "summary": "Publisher excerpt: Ultrasound time-harmonic elastography (THE) is a non-invasive imaging technique that measures soft-tissue stiffness.…",
+      "url": "https://arxiv.org/abs/2611.27792",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "FairITR: Fairness-Aware Learning of Multicategory Individualized Treatment Rules",
+      "summary": "Publisher excerpt: Individualized treatment rules (ITRs) recommend treatment decisions based on individual characteristics and can improve treatment outcomes…",
+      "url": "https://arxiv.org/abs/2611.27894",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Evaluating Prompting Strategies for Zero-Shot Multilingual Aspect-Based Sentiment Analysis with Large Language Models",
+      "summary": "Publisher excerpt: While large language models (LLMs) have advanced natural language understanding, their…",
+      "url": "https://arxiv.org/abs/2611.27807",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Enhancing Attention with Higher-Order Attention",
+      "summary": "Publisher excerpt: Current decoder large language models rely on a combination of attention, feed forward and residual layers. The attention used…",
+      "url": "https://arxiv.org/abs/2611.27764",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "ESSI: Computationally Efficient Semantic Search for Sparse Autoencoder Concepts",
+      "summary": "Publisher excerpt: Sparse autoencoders (SAEs) decompose diffusion model activations into interpretable features, but steering a model with…",
+      "url": "https://arxiv.org/abs/2611.27921",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "ENC-QA: A Diagnostic Benchmark for Vision-Language Models on Electronic Navigational Charts",
+      "summary": "Publisher excerpt: Nautical charts encode safety-critical maritime information through standardized symbols, attributes, text, and heterogeneous…",
+      "url": "https://arxiv.org/abs/2611.27858",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "DistDNA: Language Model Fingerprinting under Stochastic Decoding",
+      "summary": "Publisher excerpt: Behavioral fingerprints identify a large language model (LLM) from its responses to a shared set of prompts,…",
+      "url": "https://arxiv.org/abs/2611.27831",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "DiTraR: Diverse Scorers and Transcript-Guided Re-ranking for Video Corpus Moment Retrieval",
+      "summary": "Publisher excerpt: Video corpus moment retrieval asks a system to find, in a large collection…",
+      "url": "https://arxiv.org/abs/2611.27931",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Decision Columns as an Index: Interpretable Embeddings for Explainable Entity Matching and Search",
+      "summary": "Publisher excerpt: Business data systems must determine whether records refer to the same…",
+      "url": "https://arxiv.org/abs/2611.27910",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "DOiT: Better Money-Flow Ranking Can Coexist with Worse Account Selection in Anti-Money Laundering Review",
+      "summary": "Publisher excerpt: Anti-money laundering (AML) review selects suspicious accounts and reconstructs transfers.…",
+      "url": "https://arxiv.org/abs/2611.27809",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "DGC-Net: A Depth-Geometric Conditioning Network for Projection-Supervised OCTA Segmentation",
+      "summary": "Publisher excerpt: OCTA segmentation is commonly formulated as a projection supervised task: models observe 3D volumetric scans…",
+      "url": "https://arxiv.org/abs/2611.27854",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Communication-Efficient Federated Learning of Latent Patient Representations from Multi-Institutional EHRs",
+      "summary": "Publisher excerpt: Electronic health records (EHRs) contain rich health information for uncovering latent patient representations and…",
+      "url": "https://arxiv.org/abs/2611.27900",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "Combatting adversarial distillation",
+      "summary": "Publisher excerpt: OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
+      "url": "https://openai.com/index/combatting-adversarial-distillation",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "ChildAI-Gov: An Evidence-Linked AI System for Assessing EdTech Policies Against Children's Digital Rights",
+      "summary": "Publisher excerpt: We present ChildAI-Gov, an explainable AI system for assessing whether education-technology…",
+      "url": "https://arxiv.org/abs/2611.27799",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "Can AI help scientists identify promising drug candidates?",
+      "summary": "Publisher excerpt: MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds…",
+      "url": "https://openai.com/index/introducing-medchembench",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "BioEmu2: Scalable Emulation of Biomolecular Dynamics",
+      "summary": "Publisher excerpt: Despite major advances in structure prediction, modelling the motions and interactions that drive biomolecular function at scale remains…",
+      "url": "https://arxiv.org/abs/2611.27924",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Beyond Visual Fidelity: Comparing Categorical and Continuous World Models",
+      "summary": "Publisher excerpt: Visual world models can now generate compelling interactive worlds, but visual realism does not guarantee…",
+      "url": "https://arxiv.org/abs/2611.27870",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Beyond Self-Critique: Epistemic Convergence Control for Multi-Agent Research Verification",
+      "summary": "Publisher excerpt: Multi-agent systems for scientific claim verification increasingly rely on role-structured LLM debate to pressure-test hypotheses.…",
+      "url": "https://arxiv.org/abs/2611.27839",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Autonomous quantum machine learning via Riemannian gradient-based optimization",
+      "summary": "Publisher excerpt: Quantum machine learning models typically rely on repeated quantum measurements and classical optimization during training, making…",
+      "url": "https://arxiv.org/abs/2611.27815",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Augmentation of cardiovascular flow measurements with generative diffusion models",
+      "summary": "Publisher excerpt: Cardiovascular imaging offers several ways to measure blood flow, but each provides an incomplete, resolution-limited,…",
+      "url": "https://arxiv.org/abs/2611.27917",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Auditable Financial Knowledge Graphs: Schema-Driven Construction and Intrinsic Quality Evaluation",
+      "summary": "Publisher excerpt: Financial documents combine narrative disclosures, accounting metrics, corporate structures, management commentary, and time-dependent facts,…",
+      "url": "https://arxiv.org/abs/2611.27835",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "AnimalFarm: Auditing the Generation and Detection of Hateful Images Featuring Anthropomorphic Characters",
+      "summary": "Publisher excerpt: Anthropomorphic non-human characters have long been used to convey hateful messages targeting…",
+      "url": "https://arxiv.org/abs/2611.27905",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Anchors That Move Without Collapsing: Exclusive-Region Anchor Routing for Vision Transformers",
+      "summary": "Publisher excerpt: Anchor tokens let a vision transformer exchange global information through a few summaries,…",
+      "url": "https://arxiv.org/abs/2611.27855",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "A Methodologically Rigorous Benchmark of Linear Regression,RNN, and LSTM for S&P 500 Forecasting:Identifying Sources of Performance Inflation in Financial DeepLearning",
+      "summary": "Publisher excerpt: This study examines one-day-ahead…",
+      "url": "https://arxiv.org/abs/2611.27978",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "A Benchmark Protocol and Fairness Analysis Towards Open-Set EEG Seizure Type Classification",
+      "summary": "Publisher excerpt: Automated EEG seizure type classification systems are typically trained and evaluated under…",
+      "url": "https://arxiv.org/abs/2611.27783",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "$\\varepsilon$-SegFormer: Multi-Resolution Vision Transformers for Sparsely Supervised Segmentation in Electron Microscopy",
+      "summary": "Publisher excerpt: Segmenting organelles in electron microscopy (EM) volumes requires dense annotations that take experts…",
+      "url": "https://arxiv.org/abs/2611.27796",
+      "automated": true
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "$\\mathtt{DistP}$: Scaling Local-Update Training with Zero-Shot Hyperparameter Transfer",
+      "summary": "Publisher excerpt: Local-update methods offer a communication-efficient alternative to Distributed Data Parallelism ($\\mathtt{DDP}$), but introduce additional hyperparameters that…",
+      "url": "https://arxiv.org/abs/2611.27808",
+      "automated": true
+    },
+    {
+      "date": "2026-11-19",
+      "type": "News",
+      "publisher": "Google AI",
+      "title": "Walter Isaacson on curiosity and creativity in the AI age.",
+      "summary": "Publisher excerpt: Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human…",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson",
+      "automated": true
+    },
+    {
+      "date": "2026-11-19",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "See PR scans in action",
+      "summary": "Publisher excerpt: Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
+      "url": "https://openai.com/business/learn/pr-scans-demo",
+      "automated": true
+    },
+    {
+      "date": "2026-11-19",
+      "type": "Models",
+      "publisher": "Google AI",
+      "title": "Introducing Tool Retrieval in the Gemini API",
+      "summary": "Publisher excerpt: Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in…",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
+      "automated": true
+    },
+    {
+      "date": "2026-11-19",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+      "summary": "Publisher excerpt: Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance…",
+      "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+      "automated": true
+    },
+    {
+      "date": "2026-11-19",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "Get started with Daybreak Blue",
+      "summary": "Publisher excerpt: Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to…",
+      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+      "automated": true
+    },
+    {
+      "date": "2026-11-19",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "Explore the Codex Security Plugin",
+      "summary": "Publisher excerpt: Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing…",
+      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+      "automated": true
+    },
+    {
+      "date": "2026-11-19",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "Deploying Daybreak Red",
+      "summary": "Publisher excerpt: Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+      "url": "https://openai.com/business/learn/deploying-daybreak-red",
+      "automated": true
+    },
+    {
+      "date": "2026-11-18",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "The Silent Consensus",
+      "summary": "Publisher excerpt: Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain…",
+      "url": "https://openai.com/index/the-silent-consensus",
+      "automated": true
+    },
+    {
+      "date": "2026-11-18",
+      "type": "News",
+      "publisher": "Google AI",
+      "title": "The Gemini app is now available on lower-memory Android devices.",
+      "summary": "Publisher excerpt: The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom…",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices",
+      "automated": true
+    },
+    {
+      "date": "2026-11-18",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "Research acceleration: The jagged frontier",
+      "summary": "Publisher excerpt: OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about…",
+      "url": "https://openai.com/index/research-acceleration-jagged-frontier",
+      "automated": true
+    },
+    {
+      "date": "2026-11-18",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "Managing frontier AI risk: From training to deployment",
+      "summary": "Publisher excerpt: OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing,…",
+      "url": "https://openai.com/index/managing-frontier-ai-risk",
+      "automated": true
+    },
+    {
+      "date": "2026-11-18",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+      "summary": "Publisher excerpt: Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism…",
+      "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+      "automated": true
+    },
+    {
+      "date": "2026-11-18",
+      "type": "Models",
+      "publisher": "Google DeepMind",
+      "title": "Introducing Gemini 4 Neon",
+      "summary": "See the original publication for details.",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-neon",
+      "automated": true
+    },
+    {
+      "date": "2026-11-18",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "Inside the Codex sandbox",
+      "summary": "Publisher excerpt: See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux,…",
+      "url": "https://openai.com/index/inside-the-codex-sandbox",
+      "automated": true
+    },
+    {
+      "date": "2026-11-18",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+      "summary": "Publisher excerpt: Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment…",
+      "url": "https://openai.com/business/customer-stories/sumitomo-life",
+      "automated": true
+    },
+    {
+      "date": "2026-11-18",
+      "type": "News",
+      "publisher": "Google DeepMind",
+      "title": "Genie 4 is now available",
+      "summary": "See the original publication for details.",
+      "url": "https://deepmind.google/blog/genie-4-is-now-available",
+      "automated": true
+    },
+    {
+      "date": "2026-11-18",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "Advancing chip design with OpenAI models",
+      "summary": "Publisher excerpt: OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip…",
+      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+      "automated": true
+    },
+    {
+      "date": "2026-11-17",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "Strengthening NATO and allied cyber defenses with AI",
+      "summary": "Publisher excerpt: How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities,…",
+      "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
+      "automated": true
+    },
+    {
+      "date": "2026-11-17",
+      "type": "News",
+      "publisher": "Google AI",
+      "title": "Put Gemini to work for you",
+      "summary": "Publisher excerpt: Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S.…",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features",
+      "automated": true
+    },
+    {
+      "date": "2026-11-17",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "Introducing OpenAI for Chile",
+      "summary": "Publisher excerpt: OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups…",
+      "url": "https://openai.com/index/introducing-openai-for-chile",
+      "automated": true
+    },
+    {
+      "date": "2026-11-17",
+      "type": "Models",
+      "publisher": "OpenAI",
+      "title": "Introducing GPT-6.2 Astra and Sol",
+      "summary": "Publisher excerpt: Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT…",
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+      "automated": true
+    },
+    {
+      "date": "2026-11-17",
+      "type": "Models",
+      "publisher": "OpenAI",
+      "title": "Introducing ChatGPT for Sales",
+      "summary": "Publisher excerpt: Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update…",
+      "url": "https://openai.com/index/introducing-chatgpt-for-sales",
+      "automated": true
+    },
+    {
+      "date": "2026-11-17",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "Astra for Law leads in legal intelligence",
+      "summary": "Publisher excerpt: Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise…",
+      "url": "https://openai.com/index/astra-law-6-2",
+      "automated": true
+    },
     {
       "date": "2026-11-16",
       "type": "News",
@@ -90,9 +909,27 @@
       "date": "2026-11-16",
       "type": "News",
       "publisher": "OpenAI",
+      "title": "How Revolut raises ambition without lowering the bar",
+      "summary": "Publisher excerpt: Discover how Revolut uses OpenAI models and Codex to cut coding time by 30–60%, scale financial…",
+      "url": "https://openai.com/business/customer-stories/revolut",
+      "automated": true
+    },
+    {
+      "date": "2026-11-16",
+      "type": "News",
+      "publisher": "OpenAI",
       "title": "Broadening access to AI for scientists",
       "summary": "Publisher excerpt: We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier…",
       "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
+      "automated": true
+    },
+    {
+      "date": "2026-11-16",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "At Holiday Extras, dots get to work before anyone asks",
+      "summary": "Publisher excerpt: Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming…",
+      "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
       "automated": true
     },
     {
@@ -744,6 +1581,15 @@
       "automated": true
     },
     {
+      "date": "2026-11-12",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "ChatGPT Ads increases its market presence in 44 countries",
+      "summary": "Publisher excerpt: Aleph selected as ChatGPT Ads’ exclusive reseller in 44 countries to offer local invoicing, in-person…",
+      "url": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
+      "automated": true
+    },
+    {
       "date": "2026-11-11",
       "type": "News",
       "publisher": "Google AI",
@@ -912,6 +1758,15 @@
       "title": "Kuken Industries searches 70 years of drawings in minutes",
       "summary": "Publisher excerpt: Kuken Industries uses the OpenAI API to search 70 years of cooling tower drawings. Engineers…",
       "url": "https://openai.com/index/kuken",
+      "automated": true
+    },
+    {
+      "date": "2026-11-09",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "How VistaPrint helps small businesses get the word out",
+      "summary": "Publisher excerpt: Small business owners preparing for a launch or an event often know what they want…",
+      "url": "https://openai.com/ads/customers/vistaprint",
       "automated": true
     },
     {
@@ -17691,5 +18546,5 @@
       "automated": true
     }
   ],
-  "lastSuccessfulRefresh": "2026-11-16"
+  "lastSuccessfulRefresh": "2026-11-23"
 }
