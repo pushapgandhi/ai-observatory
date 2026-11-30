@@ -1,28 +1,676 @@
 {
-  "lastChecked": "2026-11-23",
+  "lastChecked": "2026-11-30",
   "feeds": [
     {
       "name": "OpenAI",
       "status": "ok",
-      "checked": "2026-11-23"
+      "checked": "2026-11-30"
     },
     {
       "name": "Google AI",
       "status": "ok",
-      "checked": "2026-11-23"
+      "checked": "2026-11-30"
     },
     {
       "name": "Google DeepMind",
       "status": "ok",
-      "checked": "2026-11-23"
+      "checked": "2026-11-30"
     },
     {
       "name": "arXiv",
       "status": "ok",
-      "checked": "2026-11-23"
+      "checked": "2026-11-30"
     }
   ],
   "entries": [
+    {
+      "date": "2026-11-30",
+      "type": "News",
+      "publisher": "Google AI",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "summary": "Publisher excerpt: Manage your Google data with a new setting that lets you opt…",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "automated": true
+    },
+    {
+      "date": "2026-11-30",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "summary": "Publisher excerpt: Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping…",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "automated": true
+    },
+    {
+      "date": "2026-11-30",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "People must remain in control of the future",
+      "summary": "Publisher excerpt: OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in…",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "automated": true
+    },
+    {
+      "date": "2026-11-30",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "summary": "Publisher excerpt: Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as…",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "automated": true
+    },
+    {
+      "date": "2026-11-30",
+      "type": "News",
+      "publisher": "Google AI",
+      "title": "How agents are reshaping software engineering",
+      "summary": "Publisher excerpt: Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?",
+      "summary": "Publisher excerpt: It is easy to record the loss…",
+      "url": "https://arxiv.org/abs/2611.37938",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks",
+      "summary": "Publisher excerpt: Automated red-teaming of Large Language Models (LLMs) commonly relies on attack success rates (ASR)…",
+      "url": "https://arxiv.org/abs/2611.37917",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks",
+      "summary": "Publisher excerpt: Anticipating how objects move is a fundamental capability of visual intelligence. Point tracks describe this…",
+      "url": "https://arxiv.org/abs/2611.37954",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "The Role of Recurrent Memory in Event-Based Vision",
+      "summary": "Publisher excerpt: Memory is essential for event-based vision. Event cameras respond to changes in brightness and objects with…",
+      "url": "https://arxiv.org/abs/2611.37880",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Structure-Constrained Optimal Transport for Pulmonary Vessel Point Cloud Registration in Longitudinal Chest CT",
+      "summary": "Publisher excerpt: Deformable registration of longitudinal chest CT is essential for tracking pulmonary…",
+      "url": "https://arxiv.org/abs/2611.37901",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Staged Contrastive Pretraining of Heterogeneous Pathology Cohorts: Aligning H&E with IHC, Transcriptomics, and Proteomics",
+      "summary": "Publisher excerpt: Accurate HER2 assessment guides breast cancer therapy, yet most deep…",
+      "url": "https://arxiv.org/abs/2611.37768",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Spatial But Not Temporal Reward Sparsity Drives Slow Policy Learning",
+      "summary": "Publisher excerpt: A primary difference between reinforcement and supervised learning is that rewards are generally sparse…",
+      "url": "https://arxiv.org/abs/2611.37882",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Sat3D-Bench: Benchmarking Large-Scale 3D Scene Generation from a Single Satellite Image",
+      "summary": "Publisher excerpt: Generating a large-scale 3D urban scene from a single satellite image requires preserving…",
+      "url": "https://arxiv.org/abs/2611.37929",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Rectifying Latent Dynamics inside Looped Transformers",
+      "summary": "Publisher excerpt: Looped transformers iteratively refine token representations in the hidden space, providing a promising way for latent reasoning. However,…",
+      "url": "https://arxiv.org/abs/2611.37814",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Puns Lost in Translation: A Location-Based Measure and Benchmark for English-French Pun Translation",
+      "summary": "Publisher excerpt: Existing machine translation measures and LLM-as-a-judge setups focus on global fluency…",
+      "url": "https://arxiv.org/abs/2611.37881",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Privacy Amplification by Shuffling via Random Allocation among Clones",
+      "summary": "Publisher excerpt: Shuffling is the batch sampling scheme used in most practical implementations of differentially private stochastic…",
+      "url": "https://arxiv.org/abs/2611.37850",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+      "summary": "Publisher excerpt: It is now common to post-train large language models with reinforcement…",
+      "url": "https://arxiv.org/abs/2611.37942",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Pisco Sour: Blending Distillation and Demonstrations for End-to-End Driving",
+      "summary": "Publisher excerpt: End-to-end driving policies that imitate human driving logs are limited by the state coverage of…",
+      "url": "https://arxiv.org/abs/2611.37909",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Parvulus: A 10M-Scale World Action Model for Robot Manipulation",
+      "summary": "Publisher excerpt: Vision-based robot manipulation increasingly relies on multi-billion parameter models. However, standard imitation learning uses capacity…",
+      "url": "https://arxiv.org/abs/2611.37870",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Neurosymbolic disaster assessment from satellite imagery",
+      "summary": "Publisher excerpt: After disasters, responders use satellite imagery to quickly assess damage and guide response at scale. As priorities evolve,…",
+      "url": "https://arxiv.org/abs/2611.37905",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Native Position Reindexing for Sparse Attention",
+      "summary": "Publisher excerpt: Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention…",
+      "url": "https://arxiv.org/abs/2611.37952",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Mundo: Towards Customizable World Models",
+      "summary": "Publisher excerpt: World models simulate how environments evolve under actions and physical conditions. Existing video models capture rich appearance and motion…",
+      "url": "https://arxiv.org/abs/2611.37932",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "summary": "Publisher excerpt: As agents improve, users delegate increasingly complex tasks involving sequences of tool calls…",
+      "url": "https://arxiv.org/abs/2611.37957",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
+      "summary": "Publisher excerpt: A large language model (LLM) that helps a defender secure a system can also assist a…",
+      "url": "https://arxiv.org/abs/2611.37857",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "MineNetTrace: A trajectory inference approach and Sentinel-2 benchmark for global mine monitoring",
+      "summary": "Publisher excerpt: Remote mine monitoring requires consistent and accurate mapping of mine extent from…",
+      "url": "https://arxiv.org/abs/2611.37858",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Metric-VLA: Closing the Loop Between 3D Object Pose and Action",
+      "summary": "Publisher excerpt: Vision-language-action (VLA) policies learn diverse manipulation skills from large-scale, task-oriented datasets, yet often struggle…",
+      "url": "https://arxiv.org/abs/2611.37830",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Markov Metrical Task Systems",
+      "summary": "Publisher excerpt: We study Metrical Task Systems, a broad class of problems in online algorithms, under a model where input requests are…",
+      "url": "https://arxiv.org/abs/2611.37867",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Localization Is Sufficient for GPS-Denied Aerial Navigation",
+      "summary": "Publisher excerpt: Zero-shot visual place recognition against georeferenced aerial imagery supports accurate GPS-denied UAV position estimation without task-specific training,…",
+      "url": "https://arxiv.org/abs/2611.37888",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
+      "summary": "Publisher excerpt: This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used…",
+      "url": "https://arxiv.org/abs/2611.37953",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Let It Glow: Controllable Emissification of Non-Emissive Textured 3D Assets with Video Diffusion Priors",
+      "summary": "Publisher excerpt: Prior work generates emissive materials for untextured meshes, whereas artists…",
+      "url": "https://arxiv.org/abs/2611.37798",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Let Expert Confidence Guide LoRA Merging: Margin-Aware Spectral Adaptation",
+      "summary": "Publisher excerpt: Model merging combines LoRA experts specialized in different tasks into a single model without retraining,…",
+      "url": "https://arxiv.org/abs/2611.37767",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Learning Privately from Graphs: Privacy Amplification via Structured Subsampling",
+      "summary": "Publisher excerpt: Privacy-preserving machine learning on graphs is characterized by a unique privacy-utility trade-off: to make accurate…",
+      "url": "https://arxiv.org/abs/2611.37840",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Labels, Sources and Routes: Presentation Sensitivity and Advice Following in Language Models",
+      "summary": "Publisher excerpt: A hallmark of intelligence is the ability to make reliable decisions even…",
+      "url": "https://arxiv.org/abs/2611.37772",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes",
+      "summary": "Publisher excerpt: Accurate 4D reconstruction from a few cameras offers a flexible way to reconstruct dynamic scenes for…",
+      "url": "https://arxiv.org/abs/2611.37946",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Intrinsic Layers: Unifying Amodal Layering and Intrinsic Decomposition for Object Editing and Cross-Scene Reinsertion",
+      "summary": "Publisher excerpt: Extracting editable object assets from a single image requires completing…",
+      "url": "https://arxiv.org/abs/2611.37846",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "InstanceRecon: Instance-Decomposed Scene Reconstruction from Sparse Views",
+      "summary": "Publisher excerpt: We introduce a new approach to instance-decomposed 3D scene reconstruction from sparse multi-view RGB images, producing indoor…",
+      "url": "https://arxiv.org/abs/2611.37891",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+      "summary": "Publisher excerpt: A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement…",
+      "url": "https://arxiv.org/abs/2611.37955",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "GeoGroup: Scalable Geometry-Preserving Dictionary Sharing for LLM Compression",
+      "summary": "Publisher excerpt: Cross-layer redundancy offers a powerful opportunity to compress large language models, but sharing a representation across…",
+      "url": "https://arxiv.org/abs/2611.37838",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Generative Ising Models on a Quantum Annealer",
+      "summary": "Publisher excerpt: We distill a configuration-dependent generative energy into an Ising model with fixed pairwise couplings for a quantum…",
+      "url": "https://arxiv.org/abs/2611.37899",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Generating Graphs for a Reason: Explanation-Conditioned Adapters for Discrete Flow Matching",
+      "summary": "Publisher excerpt: Generative models based on discrete flow matching can now efficiently produce molecular graphs…",
+      "url": "https://arxiv.org/abs/2611.37801",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Generalization, Explainability and Limitation of Weight-Space Programming",
+      "summary": "Publisher excerpt: The surprising ability of large language models (LLMs) to work directly on the weights of neural networks,…",
+      "url": "https://arxiv.org/abs/2611.37841",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "First-Frame Guided Target Propagation for Vision-Radar Beam Prediction in Crowded V2I",
+      "summary": "Publisher excerpt: Beam prediction can reduce training overhead for millimeter-wave (mmWave) vehicle-to-infrastructure (V2I) links, but…",
+      "url": "https://arxiv.org/abs/2611.37802",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Exploring the Potential of Multi-objective Optimization for Single-task Model Learning",
+      "summary": "Publisher excerpt: Single-task neural networks are often trained on a weighted sum of several criteria. Generative…",
+      "url": "https://arxiv.org/abs/2611.37884",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Explanation-Guided Distillation for Human-Aligned LLM-Judges",
+      "summary": "Publisher excerpt: Large language models (LLMs) are increasingly used as automated evaluators designed to emulate human judgment, yet reliably matching human…",
+      "url": "https://arxiv.org/abs/2611.37828",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Evaluating the Diagnostic Contribution of Learned Myocardial Motion Beyond Volumetric Indices in Cine MRI",
+      "summary": "Publisher excerpt: Recent deep learning models for cardiac diagnosis from cine MRI…",
+      "url": "https://arxiv.org/abs/2611.37871",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators",
+      "summary": "Publisher excerpt: Aesthetic portrait reshooting aims to improve portrait aesthetics through adjustments available…",
+      "url": "https://arxiv.org/abs/2611.37825",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for Echocardiography Agents",
+      "summary": "Publisher excerpt: Quantitative echocardiography requires synthesizing multiple cine views, executing guideline equations, and deferring…",
+      "url": "https://arxiv.org/abs/2611.37877",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Curvature-Matched Exploration: High-Probability $\\widetilde{O}(\\sqrt{dT})$ Regret for Adversarial Linear Bandits on the Euclidean Ball",
+      "summary": "Publisher excerpt: We study adversarial linear bandits on the $d$-dimensional Euclidean unit ball…",
+      "url": "https://arxiv.org/abs/2611.37836",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+      "summary": "Publisher excerpt: Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has…",
+      "url": "https://arxiv.org/abs/2611.37948",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "CiPAL: Scaling Probabilistic Learning Under Algebraic Constraints",
+      "summary": "Publisher excerpt: Machine learning models often treat predictions as unconstrained points, although real outputs must satisfy semantic constraints: trajectories…",
+      "url": "https://arxiv.org/abs/2611.37861",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+      "summary": "Publisher excerpt: Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions,…",
+      "url": "https://arxiv.org/abs/2611.37941",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+      "summary": "Publisher excerpt: Multimodal agents can now develop websites from reference screenshots through long-horizon workflows of perception,…",
+      "url": "https://arxiv.org/abs/2611.37943",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Beyond a single frame: multi-frame reflection removal",
+      "summary": "Publisher excerpt: Multi-frame reflection removal (MFRR) offers a promising research direction by exploiting complementary information across different viewpoints. However,…",
+      "url": "https://arxiv.org/abs/2611.37792",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots",
+      "summary": "Publisher excerpt: Humanoid robots hold promise for general-purpose embodied intelligence, yet their navigation systems largely inherit decoupled…",
+      "url": "https://arxiv.org/abs/2611.37799",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+      "summary": "Publisher excerpt: Weight-space programming, the ability to read a network's weights and edit them directly without gradients,…",
+      "url": "https://arxiv.org/abs/2611.37936",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Argus: From Rasterized-Camera Self-Play to Real-Camera Driving",
+      "summary": "Publisher excerpt: Self-play reinforcement learning (RL) in simulation lets driving scale with compute rather than with logged human data,…",
+      "url": "https://arxiv.org/abs/2611.37876",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "AnyStitch: Generative Large Parallax Image Stitching",
+      "summary": "Publisher excerpt: Wide field-of-view panorama stitching is important for computational photography and immersive visual applications, but often faces some challenges…",
+      "url": "https://arxiv.org/abs/2611.37898",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "Agnostic Online Learning with Reliable Abstention",
+      "summary": "Publisher excerpt: We study online learning in the adversarial injection model (Goel, Hanneke, Moran, and Shetty, 2023), where each instance…",
+      "url": "https://arxiv.org/abs/2611.37947",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "AMBI: Anytime Model-Based $π$-Improvement",
+      "summary": "Publisher excerpt: Model-based reinforcement learning (RL) enables additional computation at decision time to improve policies before executing them. Traditionally, this policy improvement…",
+      "url": "https://arxiv.org/abs/2611.37844",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+      "summary": "Publisher excerpt: Vision-language-action and world-action models have advanced robotic manipulation by learning from large-scale…",
+      "url": "https://arxiv.org/abs/2611.37854",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "ADEPT: Expert-Guided Policy Learning for Visual Game Agents via Action-Focused Step-Level Supervision",
+      "summary": "Publisher excerpt: Training visual game agents that map multimodal observations directly to native keyboard-and-mouse…",
+      "url": "https://arxiv.org/abs/2611.37849",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "A Single Pass Captures the Gain of Document Assessment in Retrieval-Augmented Generation",
+      "summary": "Publisher excerpt: Retrieval-augmented generation gives a large language model (LLM) only a few retrieved…",
+      "url": "https://arxiv.org/abs/2611.37839",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "A Quantum Duality for Grokking Transformers",
+      "summary": "Publisher excerpt: We present a quantum duality for Transformers, and use it to study Grokking. This duality originates from the…",
+      "url": "https://arxiv.org/abs/2611.37934",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
+      "summary": "Publisher excerpt: Intensive care unit (ICU) monitoring requires continuous integration of evolving patient records, yet conventional alarm systems…",
+      "url": "https://arxiv.org/abs/2611.37906",
+      "automated": true
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Research",
+      "publisher": "arXiv",
+      "title": "4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids",
+      "summary": "Publisher excerpt: Dynamic scene reconstruction methods based on 4D Gaussians suffer from popping, aliasing, and…",
+      "url": "https://arxiv.org/abs/2611.37956",
+      "automated": true
+    },
+    {
+      "date": "2026-11-24",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "Searching for distant planets with Astra",
+      "summary": "Publisher excerpt: See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s…",
+      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+      "automated": true
+    },
+    {
+      "date": "2026-11-24",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "summary": "See the original publication for details.",
+      "url": "https://openai.com/business/customer-stories/ifood",
+      "automated": true
+    },
+    {
+      "date": "2026-11-24",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "How Intentful uses dots to make more time for growth",
+      "summary": "Publisher excerpt: Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages…",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "automated": true
+    },
+    {
+      "date": "2026-11-24",
+      "type": "News",
+      "publisher": "Google AI",
+      "title": "How Gemini is changing the game for Golden State's organization and fans.",
+      "summary": "Publisher excerpt: Google Gemini partners with Golden State to power fan experiences and business…",
+      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state",
+      "automated": true
+    },
+    {
+      "date": "2026-11-24",
+      "type": "Models",
+      "publisher": "OpenAI",
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "summary": "Publisher excerpt: GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across…",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "automated": true
+    },
+    {
+      "date": "2026-11-24",
+      "type": "News",
+      "publisher": "Google DeepMind",
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "summary": "Publisher excerpt: Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem…",
+      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
+      "automated": true
+    },
+    {
+      "date": "2026-11-24",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "summary": "Publisher excerpt: ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays,…",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "automated": true
+    },
     {
       "date": "2026-11-23",
       "type": "News",
@@ -30,6 +678,15 @@
       "title": "Richpanel helps companies automate 50% of support in 30 days",
       "summary": "Publisher excerpt: Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with…",
       "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+      "automated": true
+    },
+    {
+      "date": "2026-11-23",
+      "type": "News",
+      "publisher": "OpenAI",
+      "title": "OpenAI and Cisco introduce Shirudo",
+      "summary": "Publisher excerpt: OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll…",
+      "url": "https://openai.com/index/introducing-shirudo",
       "automated": true
     },
     {
@@ -18546,5 +19203,5 @@
       "automated": true
     }
   ],
-  "lastSuccessfulRefresh": "2026-11-23"
+  "lastSuccessfulRefresh": "2026-11-30"
 }
